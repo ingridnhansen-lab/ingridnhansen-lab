@@ -2,7 +2,10 @@
   <img src="https://media.giphy.com/media/OnnUZxcHsbBN6/giphy.gif" alt="Hello from Lilo & Stitch" width="600" />
 </p>
 
- # Hi there, I'm Ingrid! Nice to meet you 
+<p align="center">
+  <img src="./assets/marquee.svg" alt="Hi there, I'm Ingrid! Nice to meet you" width="100%" />
+</p>
+
 
 * 🤵 About Me:
 * 🧭 **Product Designer** focused on **UX Research & Strategy** and data-driven design, for B2B and B2C products
