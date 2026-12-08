@@ -7,7 +7,7 @@
 </p>
 
 
-* 🤵 About Me:
+## 🤵 About Me:
 * 🧭 **Product Designer** focused on **UX Research & Strategy** and data-driven design, for B2B and B2C products
 * 🔍 Previously **UX Researcher** at Bayer Crop Science (agtech) and **Product Designer** at Experta Seguros (insurtech)
 * 🌐 Currently freelancing as a **Web & Digital Product Designer** for agencies and SMBs
@@ -24,7 +24,7 @@
 * 📫 Open to freelance projects: ingridnhansen@gmail.com
 * 😄 Pronouns: She
 
-### 🐱 Find me on
+## 🐱 Find me on
 
 * [LinkedIn](https://www.linkedin.com/in/ingridhansen-382298120/)
 * [Behance](https://www.behance.net/ingridnhansen)
