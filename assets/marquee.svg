@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="60" viewBox="0 0 800 60">
+  <style>
+    text { font: 600 24px 'Segoe UI', Arial, sans-serif; fill: #a371f7; }
+    .scroll { animation: scroll 14s linear infinite; }
+    @keyframes scroll {
+      from { transform: translateX(0); }
+      to   { transform: translateX(-500px); }
+    }
+  </style>
+  <g class="scroll">
+    <text x="0"    y="38" textLength="500" lengthAdjust="spacing">Hi there, I'm Ingrid! Nice to meet you ✦</text>
+    <text x="500"  y="38" textLength="500" lengthAdjust="spacing">Hi there, I'm Ingrid! Nice to meet you ✦</text>
+    <text x="1000" y="38" textLength="500" lengthAdjust="spacing">Hi there, I'm Ingrid! Nice to meet you ✦</text>
+  </g>
+</svg>
