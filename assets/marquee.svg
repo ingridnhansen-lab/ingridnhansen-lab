@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="60" viewBox="0 0 800 60">
   <style>
-    text { font: 600 24px 'Anton', Arial, sans-serif; fill: #F1F63F; }
+    text { font: 600 36px 'Roboto Mono', Anton, sans-serif; fill: #F1F63F; }
     .scroll { animation: scroll 14s linear infinite; }
     @keyframes scroll {
       from { transform: translateX(0); }
