@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/marquee.svg" alt="Hi there, I'm Ingrid! Nice to meet you" width="100%" />
+  <img src="./assets/marquee.svg" alt="Hi there, I'm Ingrid! Nice to meet you" width="150%" />
 </p>
 
 
