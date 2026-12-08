@@ -1,5 +1,5 @@
-<p align="left">
-  <img src="https://media.giphy.com/media/OnnUZxcHsbBN6/giphy.gif" alt="Hello from Lilo & Stitch" width="600" />
+<p align="center">
+  <img src="https://media.giphy.com/media/l2YWwMfI7cmE1MdQA/giphy.gif" alt="Mean Girls" width="480" />
 </p>
 
 <p align="center">
