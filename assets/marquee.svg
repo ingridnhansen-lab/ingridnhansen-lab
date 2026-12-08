@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="60" viewBox="0 0 800 60">
   <style>
-    text { font: 600 36px 'Roboto Mono', Anton, sans-serif; fill: #F1F63F; }
+    text { font: 400 36px Impact, 'Arial Narrow Bold', Haettenschweiler, 'Franklin Gothic Condensed', sans-serif; fill: #FFBAC5; }
     .scroll { animation: scroll 14s linear infinite; }
     @keyframes scroll {
       from { transform: translateX(0); }
-      to   { transform: translateX(-500px); }
+      to   { transform: translateX(-900px); }
     }
   </style>
   <g class="scroll">
-    <text x="0"    y="38" textLength="500" lengthAdjust="spacing">Hi there, I'm Ingrid! Nice to meet you ✦</text>
-    <text x="500"  y="38" textLength="500" lengthAdjust="spacing">Hi there, I'm Ingrid! Nice to meet you ✦</text>
-    <text x="1000" y="38" textLength="500" lengthAdjust="spacing">Hi there, I'm Ingrid! Nice to meet you ✦</text>
+    <text x="0"    y="44" textLength="820" lengthAdjust="spacing">Hi there, I'm Ingrid! Nice to meet you ✦</text>
+    <text x="900"  y="44" textLength="820" lengthAdjust="spacing">Hi there, I'm Ingrid! Nice to meet you ✦</text>
+    <text x="1800" y="44" textLength="820" lengthAdjust="spacing">Hi there, I'm Ingrid! Nice to meet you ✦</text>
   </g>
 </svg>
